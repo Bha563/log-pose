@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.5 0.008" numOctaves="3" seed="4"/>
+      <feColorMatrix values="0 0 0 0 0.25  0 0 0 0 0.13  0 0 0 0 0.04  0 0 0 0.9 -0.4"/>
+    </filter>
+    <radialGradient id="shade" cx="50%" cy="45%" r="75%">
+      <stop offset="65%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.3"/>
+    </radialGradient>
+    <path id="g1" d="M0 0 C14 180 -12 360 4 540 S22 800 2 1000"/>
+    <path id="g2" d="M0 0 C-12 220 14 420 -2 640 S-16 860 6 1000"/>
+    <path id="g3" d="M0 0 C12 90 -10 180 4 280 S14 420 0 520"/>
+  </defs>
+
+  <style>
+    .dark   { fill:none; stroke:#7A4E24; stroke-opacity:.6; stroke-width:3.5; stroke-linecap:round; }
+    .light  { fill:none; stroke:#F3D494; stroke-opacity:.65; stroke-width:5; stroke-linecap:round; }
+    .knot   { fill:none; stroke:#7A4E24; stroke-opacity:.7; stroke-width:3; }
+    .crack  { fill:none; stroke:#2B1708; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+    .edge   { fill:none; stroke:#F3D494; stroke-opacity:.7; stroke-width:3; stroke-linejoin:round; }
+    .shadow { fill:none; stroke:#5A3818; stroke-opacity:.5; stroke-width:4; stroke-linejoin:round; }
+  </style>
+
+  <!-- dark base: shows through the gaps between planks as cracks -->
+  <rect width="1600" height="1000" fill="#2B1708"/>
+
+  <!-- planks -->
+  <path fill="#DDB06A" d="M-10,0 L196,0 L193,250 L197,500 L192,750 L195,1000 L-10,1000 Z"/>
+  <path fill="#D2A25B" d="M204,0 L397,0 L394,250 L399,500 L393,750 L396,1000 L205,1000 L209,750 L203,500 L208,250 Z"/>
+  <path fill="#E3B872" d="M404,0 L595,0 L598,250 L593,500 L597,750 L594,1000 L403,1000 L411,750 L405,500 L407,250 Z"/>
+  <path fill="#D6A860" d="M606,0 L798,0 L794,250 L799,500 L795,750 L797,1000 L607,1000 L604,750 L609,500 L603,250 Z"/>
+  <path fill="#DCAE68" d="M803,0 L996,0 L999,250 L995,500 L998,750 L994,1000 L804,1000 L810,750 L805,500 L807,250 Z"/>
+  <path fill="#CF9F58" d="M1005,0 L1197,0 L1193,250 L1198,500 L1194,750 L1196,1000 L1006,1000 L1004,750 L1008,500 L1002,250 Z"/>
+  <path fill="#E0B46E" d="M1203,0 L1396,0 L1399,250 L1394,500 L1398,750 L1395,1000 L1205,1000 L1209,750 L1204,500 L1208,250 Z"/>
+  <path fill="#D5A65D" d="M1404,0 L1610,0 L1610,1000 L1408,1000 L1403,750 L1407,500 L1402,250 Z"/>
+
+  <!-- soft light streaks -->
+  <path d="M120,80 C130,200 110,300 125,420" stroke="#F6DDA0" stroke-opacity=".28" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M720,520 C730,640 712,740 726,860" stroke="#F6DDA0" stroke-opacity=".28" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M1120,60 C1130,180 1110,280 1124,400" stroke="#F6DDA0" stroke-opacity=".28" stroke-width="22" stroke-linecap="round" fill="none"/>
+
+  <!-- wavy grain -->
+  <use href="#g1" class="dark"  transform="translate(40,0)"/>
+  <use href="#g2" class="light" transform="translate(90,0)"/>
+  <use href="#g3" class="dark"  transform="translate(150,380)"/>
+
+  <use href="#g2" class="dark"  transform="translate(240,0)"/>
+  <use href="#g3" class="light" transform="translate(290,60)"/>
+  <use href="#g1" class="dark"  transform="translate(345,0)"/>
+
+  <use href="#g1" class="dark"  transform="translate(445,0)"/>
+  <use href="#g2" class="light" transform="translate(495,0)"/>
+  <use href="#g3" class="dark"  transform="translate(550,420)"/>
+
+  <use href="#g2" class="dark"  transform="translate(640,0)"/>
+  <use href="#g1" class="light" transform="translate(700,0)"/>
+  <use href="#g3" class="dark"  transform="translate(755,100)"/>
+
+  <use href="#g3" class="dark"  transform="translate(850,300)"/>
+  <use href="#g1" class="dark"  transform="translate(905,0)"/>
+  <use href="#g2" class="light" transform="translate(955,0)"/>
+
+  <use href="#g1" class="dark"  transform="translate(1045,0)"/>
+  <use href="#g3" class="light" transform="translate(1100,500)"/>
+  <use href="#g2" class="dark"  transform="translate(1150,0)"/>
+
+  <use href="#g2" class="dark"  transform="translate(1245,0)"/>
+  <use href="#g1" class="light" transform="translate(1295,0)"/>
+  <use href="#g3" class="dark"  transform="translate(1350,40)"/>
+
+  <use href="#g1" class="dark"  transform="translate(1450,0)"/>
+  <use href="#g2" class="light" transform="translate(1500,0)"/>
+  <use href="#g3" class="dark"  transform="translate(1560,380)"/>
+
+  <!-- knots -->
+  <ellipse class="knot" cx="700" cy="330" rx="20" ry="36"/>
+  <ellipse class="knot" cx="700" cy="330" rx="11" ry="21"/>
+  <ellipse class="knot" cx="700" cy="330" rx="4"  ry="9"/>
+  <ellipse class="knot" cx="1110" cy="760" rx="18" ry="32"/>
+  <ellipse class="knot" cx="1110" cy="760" rx="9"  ry="18"/>
+  <ellipse class="knot" cx="1110" cy="760" rx="3"  ry="8"/>
+  <ellipse class="knot" cx="300" cy="140" rx="16" ry="28"/>
+  <ellipse class="knot" cx="300" cy="140" rx="8"  ry="15"/>
+
+  <!-- plank edges: light on one side, shadow on the other -->
+  <path class="edge" d="M208,0 L212,250 L207,500 L213,750 L209,1000 M408,0 L411,250 L409,500 L415,750 L407,1000 M610,0 L607,250 L613,500 L608,750 L611,1000 M807,0 L811,250 L809,500 L814,750 L808,1000 M1009,0 L1006,250 L1012,500 L1008,750 L1010,1000 M1207,0 L1212,250 L1208,500 L1213,750 L1209,1000 M1408,0 L1406,250 L1411,500 L1407,750 L1412,1000"/>
+  <path class="shadow" d="M192,0 L189,250 L193,500 L188,750 L191,1000 M393,0 L390,250 L395,500 L389,750 L392,1000 M591,0 L594,250 L589,500 L593,750 L590,1000 M794,0 L790,250 L795,500 L791,750 L793,1000 M992,0 L995,250 L991,500 L994,750 L990,1000 M1193,0 L1189,250 L1194,500 L1190,750 L1192,1000 M1392,0 L1395,250 L1390,500 L1394,750 L1391,1000"/>
+
+  <!-- cracks: splits branching off the seams -->
+  <path class="crack" d="M204,520 l26,6 l-8,14 l20,10"/>
+  <path class="crack" d="M404,380 l24,8 l-6,14 l26,12 l-8,16"/>
+  <path class="crack" d="M596,860 l-20,-12 l12,-14 l-24,-10"/>
+  <path class="crack" d="M796,620 l-26,10 l8,14 l-22,12"/>
+  <path class="crack" d="M996,90 l-24,12 l10,12 l-18,14"/>
+  <path class="crack" d="M1203,180 l22,12 l-10,16 l24,10"/>
+
+  <!-- cracks: long splits inside planks -->
+  <path class="crack" d="M470,0 l8,70 l-10,60 l12,80 l-6,60 l10,90"/>
+  <path class="crack" d="M1090,540 l-6,60 l12,70 l-8,80 l10,90 l-4,100"/>
+  <path class="crack" d="M1300,300 l8,50 l-12,60 l10,70"/>
+
+  <!-- subtle texture + dark corners -->
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".5"/>
+  <rect width="1600" height="1000" fill="url(#shade)"/>
+</svg>
