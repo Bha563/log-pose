@@ -16,17 +16,18 @@
 </head>
 <body>
   <header class="site-header">
-  <h1>Log Pose</h1>
-  <p class="tagline">Find your way through the open-source intelligence seas.</p>
-  <p class="intro">A map of free tools for finding information that's already public online, like who owns a website or where a photo was taken. Pick an island to explore.</p>
-  <button id="log-btn" class="log-btn">📖 Captain's Log</button>
-  <button id="board-btn" class="log-btn">📌 Wanted Board</button>
-</header>
+    <h1>Log Pose</h1>
+    <p class="tagline">Find your way through the open-source intelligence seas.</p>
+    <p class="intro">A map of free tools for finding information that's already public online, like who owns a website or where a photo was taken. Pick an island to explore.</p>
+    <button id="log-btn" class="log-btn">📖 Captain's Log</button>
+    <button id="board-btn" class="log-btn">📌 Wanted Board</button>
+  </header>
 
   <main>
     <div class="search-bar">
       <input id="search-input" type="search" placeholder="Search every tool (try “email” or “subdomain”)…" aria-label="Search tools">
     </div>
+
     <section id="map-view" class="map-stage"></section>
 
     <section id="tool-view" class="hidden">
@@ -42,6 +43,14 @@
       <button id="clear-log-btn">Clear the log</button>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p>Built by Bhavika · <a href="https://github.com/Bha563" target="_blank" rel="noopener">GitHub</a></p>
+    <details>
+      <summary>The Pirate’s Code (use responsibly)</summary>
+      <p>Use these tools only for lawful purposes and with permission where it’s needed. Don’t use them to stalk, harass or expose anyone. Public information can be wrong or outdated, so verify it before acting. These are third-party sites with their own terms.</p>
+    </details>
+  </footer>
 
   <script src="script.js"></script>
 </body>
