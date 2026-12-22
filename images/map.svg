@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sea" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#6DBCC0"/>
+      <stop offset="100%" stop-color="#2E7E8C"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#3a2410" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a2410" stop-opacity="0.4"/>
+    </radialGradient>
+    <pattern id="grid" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V160" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.22  0 0 0 0 0.1  0.6 0 0 0 -0.12"/>
+    </filter>
+
+    <path id="wave" d="M0 0 q8 -8 16 0 t16 0 t16 0"/>
+    <line id="ray" x1="0" y1="0" x2="0" y2="-1200"/>
+
+    <path id="i1" d="M200,180 C260,140 340,150 380,200 C420,250 380,310 310,320 C240,330 170,290 160,240 C155,215 175,195 200,180 Z"/>
+    <path id="i2" d="M1150,140 C1220,110 1320,130 1360,190 C1390,240 1340,290 1270,285 C1200,280 1120,240 1110,190 C1105,165 1125,150 1150,140 Z"/>
+    <path id="i3" d="M500,520 C560,480 660,490 700,550 C735,605 690,660 620,665 C550,670 470,630 465,580 C462,550 480,535 500,520 Z"/>
+    <path id="i4" d="M1000,480 C1070,440 1180,455 1215,520 C1245,580 1190,640 1110,640 C1040,640 970,600 965,545 C963,515 980,495 1000,480 Z"/>
+    <path id="i6" d="M1300,760 C1360,725 1450,745 1475,805 C1495,860 1440,905 1375,900 C1310,895 1250,855 1255,805 C1257,785 1275,772 1300,760 Z"/>
+    <path id="i7" d="M700,800 C750,775 830,785 855,830 C875,870 830,905 775,903 C720,900 670,870 672,835 C673,818 685,808 700,800 Z"/>
+    <path id="i8" d="M720,320 C780,280 870,295 900,355 C925,410 870,460 800,455 C730,450 670,410 675,365 C677,345 695,332 720,320 Z"/>
+
+    <symbol id="compass" viewBox="-120 -120 240 240">
+      <circle r="100" fill="#EAD9B5" fill-opacity="0.6" stroke="#2B1D12" stroke-width="3"/>
+      <circle r="84" fill="none" stroke="#2B1D12" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <path d="M0,-98 L14,-14 L98,0 L14,14 L0,98 L-14,14 L-98,0 L-14,-14 Z" fill="#2B1D12" fill-opacity="0.8"/>
+      <path d="M0,-98 L14,-14 L-14,-14 Z" fill="#A4272B"/>
+      <text y="-106" text-anchor="middle" font-family="serif" font-size="20" fill="#2B1D12">N</text>
+    </symbol>
+
+    <g id="corner">
+      <circle cx="40" cy="40" r="28" fill="#C9962B" stroke="#2B1D12" stroke-width="3"/>
+      <circle cx="40" cy="40" r="14" fill="#EAD9B5" stroke="#2B1D12" stroke-width="2"/>
+      <circle cx="40" cy="40" r="4" fill="#A4272B"/>
+    </g>
+
+    <g id="rays" stroke="#2B1D12" stroke-opacity="0.13" stroke-width="1.5">
+      <use href="#ray" transform="rotate(0)"/>
+      <use href="#ray" transform="rotate(22.5)"/>
+      <use href="#ray" transform="rotate(45)"/>
+      <use href="#ray" transform="rotate(67.5)"/>
+      <use href="#ray" transform="rotate(90)"/>
+      <use href="#ray" transform="rotate(112.5)"/>
+      <use href="#ray" transform="rotate(135)"/>
+      <use href="#ray" transform="rotate(157.5)"/>
+      <use href="#ray" transform="rotate(180)"/>
+      <use href="#ray" transform="rotate(202.5)"/>
+      <use href="#ray" transform="rotate(225)"/>
+      <use href="#ray" transform="rotate(247.5)"/>
+      <use href="#ray" transform="rotate(270)"/>
+      <use href="#ray" transform="rotate(292.5)"/>
+      <use href="#ray" transform="rotate(315)"/>
+      <use href="#ray" transform="rotate(337.5)"/>
+    </g>
+  </defs>
+
+  <style>
+    .halo { fill:none; stroke:#ffffff; stroke-opacity:.45; stroke-width:18; stroke-dasharray:2 8; stroke-linecap:round; }
+    .land { fill:#E8D5A3; stroke:#2B1D12; stroke-width:2.5; stroke-linejoin:round; }
+    .wave { fill:none; stroke:#ffffff; stroke-opacity:.5; stroke-width:2.5; stroke-linecap:round; }
+    .peak { fill:none; stroke:#2B1D12; stroke-opacity:.55; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .label { font-family:serif; font-style:italic; font-size:26px; fill:#2B1D12; fill-opacity:.8; text-anchor:middle; }
+        @keyframes drift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(14px); } }
+    @keyframes bob   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .wave { animation: drift 6s ease-in-out infinite; }
+    .wave:nth-of-type(3n)   { animation-duration: 8s; animation-delay: -2s; }
+    .wave:nth-of-type(3n+1) { animation-duration: 7s; animation-delay: -4s; }
+    .monster { animation: bob 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .wave, .monster { animation: none; } }
+  </style>
+
+  <rect width="1600" height="1000" fill="url(#sea)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <use href="#rays" transform="translate(220,800)"/>
+  
+  <text x="800" y="725" text-anchor="middle" font-family="serif" font-style="italic" font-size="34" letter-spacing="12" fill="#ffffff" fill-opacity="0.35">THE OPEN SEAS</text>
+
+  <use href="#wave" class="wave" x="520" y="250"/>
+  <use href="#wave" class="wave" x="700" y="200"/>
+  <use href="#wave" class="wave" x="860" y="330"/>
+  <use href="#wave" class="wave" x="640" y="380"/>
+  <use href="#wave" class="wave" x="780" y="520"/>
+  <use href="#wave" class="wave" x="380" y="430"/>
+  <use href="#wave" class="wave" x="900" y="640"/>
+  <use href="#wave" class="wave" x="1000" y="330"/>
+  <use href="#wave" class="wave" x="1400" y="450"/>
+  <use href="#wave" class="wave" x="1450" y="620"/>
+  <use href="#wave" class="wave" x="560" y="780"/>
+  <use href="#wave" class="wave" x="1080" y="760"/>
+  <use href="#wave" class="wave" x="300" y="620"/>
+  <use href="#wave" class="wave" x="430" y="120"/>
+
+  <use href="#i1" class="halo"/><use href="#i1" class="land"/>
+  <use href="#i2" class="halo"/><use href="#i2" class="land"/>
+  <use href="#i3" class="halo"/><use href="#i3" class="land"/>
+  <use href="#i4" class="halo"/><use href="#i4" class="land"/>
+  <use href="#i6" class="halo"/><use href="#i6" class="land"/>
+  <use href="#i7" class="halo"/><use href="#i7" class="land"/>
+  <use href="#i8" class="halo"/><use href="#i8" class="land"/>
+
+  <path class="peak" d="M240,260 l12,-20 l12,20 M270,265 l10,-16 l10,16"/>
+  <path class="peak" d="M1200,235 l12,-20 l12,20 M1235,240 l10,-16 l10,16"/>
+  <path class="peak" d="M560,610 l12,-20 l12,20 M595,615 l10,-16 l10,16"/>
+  <path class="peak" d="M1060,590 l12,-20 l12,20 M1095,595 l10,-16 l10,16"/>
+  <path class="peak" d="M1340,860 l12,-20 l12,20"/>
+  <path class="peak" d="M760,410 l12,-20 l12,20 M795,415 l10,-16 l10,16"/>
+
+  <text class="label" x="270" y="225">Username Isle</text>
+  <text class="label" x="1235" y="190">Email Bay</text>
+  <text class="label" x="585" y="560">Domain &amp; IP</text>
+  <text class="label" x="1090" y="525">Geolocation</text>
+  <text class="label" x="765" y="850">Archives</text>
+  <text class="label" x="1375" y="825">Threat Intel</text>
+  <text class="label" x="790" y="365">Crypto</text>
+
+  <path d="M300,260 C450,380 400,470 580,570 S950,420 1100,540 S1330,400 1250,225"
+        fill="none" stroke="#A4272B" stroke-width="3.5" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <path d="M1236,211 L1264,239 M1264,211 L1236,239" stroke="#A4272B" stroke-width="6" stroke-linecap="round"/>
+
+  <g class="monster">
+    <path d="M960,885 q30,-60 60,0 q30,-60 60,0 q30,-60 60,0" fill="none" stroke="#1B3A4B" stroke-width="12" stroke-linecap="round"/>
+    <path d="M1140,885 q10,-70 55,-60 q20,6 8,24 l-30,14 z" fill="#1B3A4B"/>
+    <circle cx="1183" cy="835" r="3.5" fill="#EAD9B5"/>
+    <path d="M950,890 l-22,-14 m22,14 l-24,6" stroke="#1B3A4B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M950,900 q15,10 30,0 M1030,900 q15,10 30,0 M1110,900 q15,10 30,0" class="wave"/>
+  </g>
+
+  <use href="#compass" x="120" y="700" width="200" height="200"/>
+  
+  <rect width="1600" height="1000" filter="url(#grain)"/>
+  <rect width="1600" height="1000" fill="url(#vig)"/>
+
+  <rect x="20" y="20" width="1560" height="960" fill="none" stroke="#7A5524" stroke-width="40"/>
+  <rect x="44" y="44" width="1512" height="912" fill="none" stroke="#2B1D12" stroke-width="3"/>
+  <rect x="3" y="3" width="1594" height="994" fill="none" stroke="#2B1D12" stroke-width="3"/>
+  <rect x="24" y="24" width="1552" height="952" fill="none" stroke="#C9962B" stroke-width="2" stroke-dasharray="10 8"/>
+  <use href="#corner"/>
+  <use href="#corner" transform="translate(1600,0) scale(-1,1)"/>
+  <use href="#corner" transform="translate(0,1000) scale(1,-1)"/>
+  <use href="#corner" transform="translate(1600,1000) scale(-1,-1)"/>
+</svg>
