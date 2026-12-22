@@ -1,0 +1,845 @@
+[
+  {
+    "id": 1,
+    "name": "Sherlock",
+    "category": "Username",
+    "type": "CLI",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "description": "Checks a username across hundreds of social sites at once."
+  },
+  {
+    "id": 2,
+    "name": "WhatsMyName",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://whatsmyname.app",
+    "description": "Web version of username checking, no install needed."
+  },
+  {
+    "id": 3,
+    "name": "Hunter.io",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://hunter.io",
+    "description": "Finds email addresses linked to a company domain."
+  },
+  {
+    "id": 4,
+    "name": "Have I Been Pwned",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://haveibeenpwned.com",
+    "description": "Shows if an email appeared in a known data breach."
+  },
+  {
+    "id": 5,
+    "name": "Shodan",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://www.shodan.io",
+    "description": "Search engine for internet-connected devices and servers."
+  },
+  {
+    "id": 6,
+    "name": "ViewDNS",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://viewdns.info",
+    "description": "Bundle of DNS and whois lookups in one place."
+  },
+  {
+    "id": 7,
+    "name": "theHarvester",
+    "category": "Domain & IP",
+    "type": "CLI",
+    "url": "https://github.com/laramies/theHarvester",
+    "description": "Collects emails, subdomains and hosts for a domain."
+  },
+  {
+    "id": 8,
+    "name": "Wayback Machine",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://web.archive.org",
+    "description": "See old saved versions of websites."
+  },
+  {
+    "id": 9,
+    "name": "Google Earth",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://earth.google.com",
+    "description": "Satellite imagery for verifying and locating places."
+  },
+  {
+    "id": 10,
+    "name": "Mapillary",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.mapillary.com",
+    "description": "Crowdsourced street-level photos to confirm a location."
+  },
+  {
+    "id": 11,
+    "name": "Blockchair",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://blockchair.com",
+    "description": "Explore crypto transactions and wallet addresses."
+  },
+  {
+    "id": 12,
+    "name": "VirusTotal",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.virustotal.com",
+    "description": "Scans files, links and domains against many security engines."
+  },
+
+  {
+    "id": 13,
+    "name": "Namechk",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://namechk.com",
+    "description": "Checks if a username or domain name is taken across platforms."
+  },
+  {
+    "id": 14,
+    "name": "Maigret",
+    "category": "Username",
+    "type": "CLI",
+    "url": "https://github.com/soxoj/maigret",
+    "description": "Builds a profile of a person from just a username."
+  },
+  {
+    "id": 15,
+    "name": "Instant Username Search",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://instantusername.com",
+    "description": "Fast check of a username on hundreds of sites at once."
+  },
+  {
+    "id": 16,
+    "name": "EmailRep",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://emailrep.io",
+    "description": "Shows how reputable or suspicious an email address looks."
+  },
+  {
+    "id": 17,
+    "name": "Holehe",
+    "category": "Email",
+    "type": "CLI",
+    "url": "https://github.com/megadose/holehe",
+    "description": "Checks which websites an email address is registered on."
+  },
+  {
+    "id": 18,
+    "name": "Epieos",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://epieos.com",
+    "description": "Finds accounts and public info linked to an email or phone."
+  },
+  {
+    "id": 19,
+    "name": "crt.sh",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://crt.sh",
+    "description": "Searches certificate logs to uncover a domain's subdomains."
+  },
+  {
+    "id": 20,
+    "name": "SecurityTrails",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://securitytrails.com",
+    "description": "Historical DNS records and domain data."
+  },
+  {
+    "id": 21,
+    "name": "Censys",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://platform.censys.io",
+    "description": "Search engine for hosts and certificates exposed on the internet."
+  },
+  {
+    "id": 22,
+    "name": "Amass",
+    "category": "Domain & IP",
+    "type": "CLI",
+    "url": "https://owasp.org/amass",
+    "description": "Maps a domain's subdomains and external attack surface."
+  },
+  {
+    "id": 23,
+    "name": "BuiltWith",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://builtwith.com",
+    "description": "Shows what technologies a website is built on."
+  },
+  {
+    "id": 24,
+    "name": "DNSDumpster",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://dnsdumpster.com",
+    "description": "Free DNS recon and network mapping for a domain."
+  },
+  {
+    "id": 25,
+    "name": "EO Browser",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://apps.sentinel-hub.com/eo-browser/",
+    "description": "Free satellite imagery to check how a place looked on a date."
+  },
+  {
+    "id": 26,
+    "name": "SunCalc",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.suncalc.org",
+    "description": "Sun position by place and time, handy for verifying photo timing."
+  },
+  {
+    "id": 27,
+    "name": "Overpass Turbo",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://overpass-turbo.eu",
+    "description": "Query OpenStreetMap data to find specific places or objects."
+  },
+  {
+    "id": 28,
+    "name": "Archive.today",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://archive.ph",
+    "description": "Saves permanent snapshots of web pages."
+  },
+  {
+    "id": 29,
+    "name": "Memento Time Travel",
+    "category": "Archives",
+    "type": "Web",
+    "url": "http://timetravel.mementoweb.org",
+    "description": "Looks for old versions of a page across many web archives."
+  },
+  {
+    "id": 30,
+    "name": "AbuseIPDB",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.abuseipdb.com",
+    "description": "Community reports on suspicious or malicious IP addresses."
+  },
+  {
+    "id": 31,
+    "name": "urlscan.io",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://urlscan.io",
+    "description": "Scans a link safely and shows what the page loads and does."
+  },
+  {
+    "id": 32,
+    "name": "AlienVault OTX",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://otx.alienvault.com",
+    "description": "Community-shared threat indicators and reports."
+  },
+  {
+    "id": 33,
+    "name": "Etherscan",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://etherscan.io",
+    "description": "Explore Ethereum transactions, wallets and contracts."
+  },
+  {
+    "id": 34,
+    "name": "WalletExplorer",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://www.walletexplorer.com",
+    "description": "Groups Bitcoin addresses into wallets to trace money flow."
+  },
+
+  {
+    "id": 35,
+    "name": "Social Analyzer",
+    "category": "Username",
+    "type": "CLI",
+    "url": "https://github.com/qeeqbox/social-analyzer",
+    "description": "Finds a person's profiles across hundreds of social platforms."
+  },
+  {
+    "id": 36,
+    "name": "Blackbird",
+    "category": "Username",
+    "type": "CLI",
+    "url": "https://github.com/p1ngul1n0/blackbird",
+    "description": "Searches usernames and emails across many sites."
+  },
+  {
+    "id": 37,
+    "name": "KnowEm",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://knowem.com",
+    "description": "Checks if a username or brand name is free on 500+ sites."
+  },
+  {
+    "id": 38,
+    "name": "Phonebook.cz",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://phonebook.cz",
+    "description": "Lists emails, domains and URLs tied to a domain."
+  },
+  {
+    "id": 39,
+    "name": "DeHashed",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://dehashed.com",
+    "description": "Searches leaked databases for emails, usernames and more."
+  },
+  {
+    "id": 40,
+    "name": "BreachDirectory",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://breachdirectory.org",
+    "description": "Checks whether an email or username appeared in a breach."
+  },
+  {
+    "id": 41,
+    "name": "ICANN Lookup",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://lookup.icann.org",
+    "description": "Official registration data for a domain."
+  },
+  {
+    "id": 42,
+    "name": "IPinfo",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://ipinfo.io",
+    "description": "Location, network owner and details for an IP address."
+  },
+  {
+    "id": 43,
+    "name": "SpiderFoot",
+    "category": "Domain & IP",
+    "type": "CLI",
+    "url": "https://www.spiderfoot.net",
+    "description": "Automates recon on a domain, IP, email or name."
+  },
+  {
+    "id": 44,
+    "name": "Recon-ng",
+    "category": "Domain & IP",
+    "type": "CLI",
+    "url": "https://github.com/lanmaster53/recon-ng",
+    "description": "Modular framework for web reconnaissance."
+  },
+  {
+    "id": 45,
+    "name": "Subfinder",
+    "category": "Domain & IP",
+    "type": "CLI",
+    "url": "https://docs.projectdiscovery.io/tools/subfinder",
+    "description": "Fast discovery of a domain's subdomains."
+  },
+  {
+    "id": 46,
+    "name": "Wikimapia",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://wikimapia.org",
+    "description": "Crowd-edited map with notes on buildings and places."
+  },
+  {
+    "id": 47,
+    "name": "OpenStreetMap",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.openstreetmap.org",
+    "description": "Free, detailed community map of the world."
+  },
+  {
+    "id": 48,
+    "name": "Flightradar24",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.flightradar24.com",
+    "description": "Live and past flight tracking."
+  },
+  {
+    "id": 49,
+    "name": "MarineTraffic",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.marinetraffic.com",
+    "description": "Live ship positions and port activity."
+  },
+  {
+    "id": 50,
+    "name": "Common Crawl",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://commoncrawl.org",
+    "description": "Huge open dataset of web pages crawled over the years."
+  },
+  {
+    "id": 51,
+    "name": "ArchiveBox",
+    "category": "Archives",
+    "type": "CLI",
+    "url": "https://archivebox.io",
+    "description": "Self-hosted tool to save your own copies of web pages."
+  },
+  {
+    "id": 52,
+    "name": "Ghostarchive",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://ghostarchive.org",
+    "description": "Saves page snapshots, including some video pages."
+  },
+  {
+    "id": 53,
+    "name": "GreyNoise",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.greynoise.io",
+    "description": "Tells you if an IP is just internet background noise or a real threat."
+  },
+  {
+    "id": 54,
+    "name": "MalwareBazaar",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://bazaar.abuse.ch",
+    "description": "Shared database of malware samples."
+  },
+  {
+    "id": 55,
+    "name": "ThreatFox",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://threatfox.abuse.ch",
+    "description": "Shares indicators of compromise like bad IPs and domains."
+  },
+  {
+    "id": 56,
+    "name": "Hybrid Analysis",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.hybrid-analysis.com",
+    "description": "Runs suspicious files in a sandbox and reports what they do."
+  },
+  {
+    "id": 57,
+    "name": "ANY.RUN",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://any.run",
+    "description": "Interactive sandbox to watch malware behave live."
+  },
+  {
+    "id": 58,
+    "name": "Blockchain Explorer",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://www.blockchain.com/explorer",
+    "description": "Look up Bitcoin and Ethereum transactions and addresses."
+  },
+  {
+    "id": 59,
+    "name": "Solscan",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://solscan.io",
+    "description": "Explorer for Solana transactions and wallets."
+  },
+  {
+    "id": 60,
+    "name": "Arkham Intelligence",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://intel.arkm.com",
+    "description": "Labels wallets and traces who owns them."
+  },
+
+  {
+    "id": 61,
+    "name": "CheckUsernames",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://checkusernames.com",
+    "description": "Checks if a username is taken on a long list of social and web services."
+  },
+  {
+    "id": 62,
+    "name": "UserSearch.org",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://usersearch.org",
+    "description": "Simple username search across many public sites."
+  },
+  {
+    "id": 63,
+    "name": "Social Searcher",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://www.social-searcher.com",
+    "description": "Searches public social media posts for a name, keyword or hashtag."
+  },
+  {
+    "id": 64,
+    "name": "TGStat",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://tgstat.com",
+    "description": "Stats and search for public Telegram channels and posts."
+  },
+  {
+    "id": 65,
+    "name": "Namecheckr",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://www.namecheckr.com",
+    "description": "Checks a name across social handles and domains in one go."
+  },
+  {
+    "id": 66,
+    "name": "Followgraph",
+    "category": "Username",
+    "type": "Web",
+    "url": "https://followgraph.vercel.app",
+    "description": "Shows how Mastodon accounts connect through who they follow."
+  },
+  {
+    "id": 67,
+    "name": "h8mail",
+    "category": "Email",
+    "type": "CLI",
+    "url": "https://github.com/khast3x/h8mail",
+    "description": "Looks up whether an email shows up in breach datasets."
+  },
+  {
+    "id": 68,
+    "name": "MXToolbox",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://mxtoolbox.com",
+    "description": "Checks a domain's email setup (MX, SPF) and blacklist status."
+  },
+  {
+    "id": 69,
+    "name": "Intelligence X",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://intelx.io",
+    "description": "Search engine for emails, domains and more across leaks and archives. Some features need an account."
+  },
+  {
+    "id": 70,
+    "name": "Google Messageheader",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://toolbox.googleapps.com/apps/messageheader/",
+    "description": "Reads an email's header to show the path it took and spot spoofing."
+  },
+  {
+    "id": 71,
+    "name": "GHunt",
+    "category": "Email",
+    "type": "CLI",
+    "url": "https://github.com/mxrch/GHunt",
+    "description": "Pulls public info tied to a Google account."
+  },
+  {
+    "id": 72,
+    "name": "Hudson Rock Free Tools",
+    "category": "Email",
+    "type": "Web",
+    "url": "https://www.hudsonrock.com/free-tools",
+    "description": "Free checks for whether an email or domain appears in infostealer malware data."
+  },
+  {
+    "id": 73,
+    "name": "Wappalyzer",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://www.wappalyzer.com",
+    "description": "Detects the technologies a website is built with."
+  },
+  {
+    "id": 74,
+    "name": "PublicWWW",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://publicwww.com",
+    "description": "Searches website source code to find sites sharing the same code or trackers."
+  },
+  {
+    "id": 75,
+    "name": "Web Check",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://web-check.xyz",
+    "description": "All-in-one report on a website: DNS, headers, certificates and more."
+  },
+  {
+    "id": 76,
+    "name": "Netlas",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://netlas.io",
+    "description": "Search engine for internet-connected devices and domains."
+  },
+  {
+    "id": 77,
+    "name": "Hurricane Electric BGP Toolkit",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://bgp.he.net",
+    "description": "Shows which network (ASN) owns an IP address or domain."
+  },
+  {
+    "id": 78,
+    "name": "RIPEstat",
+    "category": "Domain & IP",
+    "type": "Web",
+    "url": "https://stat.ripe.net",
+    "description": "Routing and registry data about IP addresses and networks."
+  },
+  {
+    "id": 79,
+    "name": "Zoom Earth",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://zoom.earth",
+    "description": "Near real-time satellite and weather imagery."
+  },
+  {
+    "id": 80,
+    "name": "Copernicus Browser",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://browser.dataspace.copernicus.eu",
+    "description": "Free Sentinel satellite imagery from the European space programme."
+  },
+  {
+    "id": 81,
+    "name": "Geohints",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://geohints.com",
+    "description": "Visual clues like road lines and signs that help guess a country from a photo."
+  },
+  {
+    "id": 82,
+    "name": "MoonCalc",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.mooncalc.org",
+    "description": "Moon position and phase for a place and time, useful for checking photo timing."
+  },
+  {
+    "id": 83,
+    "name": "N2YO",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.n2yo.com",
+    "description": "Live satellite tracking and pass predictions."
+  },
+  {
+    "id": 84,
+    "name": "ADS-B Exchange",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.adsbexchange.com",
+    "description": "Crowd-sourced aircraft tracking with unfiltered flight data."
+  },
+  {
+    "id": 85,
+    "name": "VesselFinder",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.vesselfinder.com",
+    "description": "Live ship positions and port calls."
+  },
+  {
+    "id": 86,
+    "name": "OpenRailwayMap",
+    "category": "Geolocation",
+    "type": "Web",
+    "url": "https://www.openrailwaymap.org",
+    "description": "Map of railway tracks, signals and stations built on OpenStreetMap."
+  },
+  {
+    "id": 87,
+    "name": "Internet Archive",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://archive.org",
+    "description": "Huge library of archived web pages, books, audio and video."
+  },
+  {
+    "id": 88,
+    "name": "OldWeb.today",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://oldweb.today",
+    "description": "Browse archived sites inside a browser from that era."
+  },
+  {
+    "id": 89,
+    "name": "Waybackurls",
+    "category": "Archives",
+    "type": "CLI",
+    "url": "https://github.com/tomnomnom/waybackurls",
+    "description": "Pulls every URL the Wayback Machine knows for a domain."
+  },
+  {
+    "id": 90,
+    "name": "Perma.cc",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://perma.cc",
+    "description": "Creates permanent archived links so a source can't disappear. Needs an account."
+  },
+  {
+    "id": 91,
+    "name": "Google Dataset Search",
+    "category": "Archives",
+    "type": "Web",
+    "url": "https://datasetsearch.research.google.com",
+    "description": "Finds public datasets across thousands of sources."
+  },
+  {
+    "id": 92,
+    "name": "URLhaus",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://urlhaus.abuse.ch",
+    "description": "Database of malicious URLs used to spread malware."
+  },
+  {
+    "id": 93,
+    "name": "MITRE ATT&CK",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://attack.mitre.org",
+    "description": "Knowledge base of how attackers operate, organized by tactics and techniques."
+  },
+  {
+    "id": 94,
+    "name": "CVE",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.cve.org",
+    "description": "Official list of publicly known security vulnerabilities and their IDs."
+  },
+  {
+    "id": 95,
+    "name": "NIST NVD",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://nvd.nist.gov",
+    "description": "US government database of vulnerabilities with severity scores."
+  },
+  {
+    "id": 96,
+    "name": "CyberChef",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://gchq.github.io/CyberChef/",
+    "description": "Browser toolkit to decode, convert and analyze data."
+  },
+  {
+    "id": 97,
+    "name": "Ransomware.live",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.ransomware.live",
+    "description": "Tracks ransomware groups and the victims they publish."
+  },
+  {
+    "id": 98,
+    "name": "CERT-In",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://www.cert-in.org.in",
+    "description": "India's national cybersecurity agency, with advisories and incident info."
+  },
+  {
+    "id": 99,
+    "name": "OpenPhish",
+    "category": "Threat Intel",
+    "type": "Web",
+    "url": "https://openphish.com",
+    "description": "Feed and lookups of known phishing sites."
+  },
+  {
+    "id": 100,
+    "name": "Mempool.space",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://mempool.space",
+    "description": "Watch Bitcoin transactions and fees in real time."
+  },
+  {
+    "id": 101,
+    "name": "Ransomwhere",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://ransomwhe.re",
+    "description": "Open dataset of crypto payments made to ransomware."
+  },
+  {
+    "id": 102,
+    "name": "Tronscan",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://tronscan.org",
+    "description": "Explorer for the Tron blockchain."
+  },
+  {
+    "id": 103,
+    "name": "BscScan",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://bscscan.com",
+    "description": "Explorer for BNB Smart Chain transactions and contracts."
+  },
+  {
+    "id": 104,
+    "name": "OKLink",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://www.oklink.com",
+    "description": "Multi-chain blockchain explorer."
+  },
+  {
+    "id": 105,
+    "name": "Chainabuse",
+    "category": "Crypto",
+    "type": "Web",
+    "url": "https://www.chainabuse.com",
+    "description": "Public reports of scam and abusive crypto addresses."
+  }
+]
