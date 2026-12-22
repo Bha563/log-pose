@@ -1,0 +1,563 @@
+:root {
+  --parchment: #EAD9B5;
+  --paper-dark: #D4BC8A;
+  --ink: #2B1D12;
+  --navy: #1B3A4B;
+  --teal: #3F7F86;
+  --red: #A4272B;
+  --gold: #C9962B;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Alegreya', Georgia, serif;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(120, 80, 30, 0.35) 100%),
+    var(--parchment);
+  min-height: 100vh;
+}
+
+.site-header { text-align: center; padding: 4rem 1rem; }
+
+h1 {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 4rem;
+  color: var(--navy);
+}
+
+.tagline {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: var(--red);
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.tool-card {
+  background: var(--paper-dark);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  padding: 1.2rem;
+  box-shadow: 4px 4px 0 rgba(43, 29, 18, 0.35);
+  transition: transform 0.15s;
+}
+
+.tool-card:hover { transform: translateY(-4px) rotate(-0.5deg); }
+
+.tool-category {
+  font-family: 'Caveat', cursive;
+  color: var(--red);
+  font-size: 1.2rem;
+}
+
+.tool-card h2 {
+  font-family: 'IM Fell English SC', serif;
+  color: var(--navy);
+  font-size: 1.6rem;
+  margin: 0.2rem 0 0.5rem;
+}
+
+.tool-desc { font-size: 0.95rem; line-height: 1.4; margin-bottom: 1rem; }
+
+.tool-footer { display: flex; justify-content: space-between; align-items: center; }
+
+.tool-type {
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  border-radius: 99px;
+}
+
+.tool-footer a { color: var(--teal); font-weight: 600; text-decoration: none; }
+.tool-footer a:hover { color: var(--red); }
+
+/* captain's desk behind the main map */
+body {
+  background:
+    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.5) 100%),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.06) 0 2px, transparent 2px 7px),
+    #4A2F1A;
+  background-attachment: fixed;
+}
+
+/* cards: taped-on paper look */
+.tool-card {
+  position: relative;
+  background: rgba(240, 226, 190, 1);   
+}
+
+.tool-card::before {
+  content: '';
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 70px;
+  height: 20px;
+  background: rgba(201, 150, 43, 0.55);
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+.tool-card:nth-child(even) { transform: rotate(0.6deg); }
+.tool-card:nth-child(3n)   { transform: rotate(-0.7deg); }
+.tool-card:hover           { transform: translateY(-6px) rotate(0deg); }
+
+/* header as a parchment banner */
+.site-header {
+  background: rgba(240, 226, 190, 0.95);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 rgba(43, 29, 18, 0.35);
+  max-width: 760px;
+  margin: 4rem auto 3rem;
+  padding: 2rem 1rem;
+}
+
+/* see-through but blurred cards */
+.tool-card {
+  background: rgba(240, 226, 190, 0.82);
+  backdrop-filter: blur(6px);
+}
+
+/* ---------- map homepage ---------- */
+.hidden { display: none; }
+
+.site-header { margin: 1.5rem auto; padding: 1rem; }
+.site-header h1 { font-size: 3rem; }
+
+.map-stage {
+  position: relative;
+  width: min(96%, 1500px);
+  aspect-ratio: 16 / 10;
+  margin: 0 auto 3rem;
+  background: url('images/map.svg') center / 100% 100% no-repeat;
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 rgba(43, 29, 18, 0.4);
+}
+
+.island {
+  position: absolute;
+  width: 17%;
+  height: 21%;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: 3px dashed transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.island:hover,
+.island:focus-visible {
+  transform: translate(-50%, -50%) scale(1.07);
+  border-color: var(--red);
+  background: rgba(164, 39, 43, 0.14);
+  outline: none;
+}
+
+.island-badge {
+  position: absolute;
+  top: 0;
+  right: 6%;
+  min-width: 30px;
+  height: 30px;
+  line-height: 24px;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--red);
+  color: #F0E2BE;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#tool-view { max-width: 1100px; margin: 0 auto; }
+
+#category-title {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 3rem;
+  text-align: center;
+  color: var(--navy);
+  background: rgba(240, 226, 190, 0.95);
+  border: 3px solid var(--ink);
+  max-width: 500px;
+  margin: 1rem auto 2rem;
+  padding: 0.5rem 1rem;
+}
+
+#back-btn {
+  display: block;
+  margin: 0 auto;
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+  color: var(--ink);
+  background: var(--gold);
+  border: 3px solid var(--ink);
+  padding: 0.3rem 1.2rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 rgba(43, 29, 18, 0.4);
+}
+
+#back-btn:hover { background: var(--red); color: #F0E2BE; }
+
+/* ---------- wanted posters ---------- */
+.tool-card {
+  background: none;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  padding: 0;
+  /* black outline that follows the torn edge */
+  filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000)
+          drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000)
+          drop-shadow(5px 6px 4px rgba(43, 29, 18, 0.45));
+}
+
+.tool-card::before { content: none; }
+
+.poster {
+  background:
+    radial-gradient(ellipse at center, #F3E6C2 40%, #DCC48F 100%);
+  padding: 14px;
+  clip-path: polygon(
+    0% 2%, 5% 0%, 11% 2.5%, 18% 0.5%, 26% 2%, 34% 0%, 42% 2.5%, 50% 0.5%,
+    58% 2%, 66% 0%, 74% 2.5%, 82% 0.5%, 90% 2%, 96% 0%, 100% 2%,
+    100% 97.5%, 94% 100%, 86% 97.5%, 78% 100%, 70% 97.5%, 62% 100%,
+    54% 97.5%, 46% 100%, 38% 97.5%, 30% 100%, 22% 97.5%, 14% 100%,
+    6% 97.5%, 0% 99%
+  );
+}
+
+.tool-card:nth-child(even) .poster {
+  clip-path: polygon(
+    0% 1%, 7% 2.5%, 15% 0%, 23% 2%, 31% 0.5%, 39% 2.5%, 47% 0%, 55% 2%,
+    63% 0.5%, 71% 2.5%, 79% 0%, 87% 2%, 94% 0.5%, 100% 2%,
+    100% 98.5%, 92% 100%, 84% 97.5%, 76% 100%, 68% 97.5%, 60% 100%,
+    52% 97.5%, 44% 100%, 36% 97.5%, 28% 100%, 20% 97.5%, 12% 100%,
+    5% 97.5%, 0% 100%
+  );
+}
+
+.poster-inner {
+  border: 3px solid var(--ink);
+  padding: 1rem 1rem 0.9rem;
+  text-align: center;
+}
+
+.wanted {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 2.6rem;
+  letter-spacing: 6px;
+  line-height: 1;
+  color: var(--ink);
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.mugshot {
+  height: 110px;
+  border: 3px solid var(--ink);
+  background: #CDB583;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.7rem;
+}
+
+.mugshot span {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 4.5rem;
+  color: var(--ink);
+  opacity: 0.8;
+}
+
+.poster-inner h2 {
+  font-size: 1.7rem;
+  color: var(--ink);
+  margin: 0;
+}
+
+.poster-inner .tool-category {
+  font-size: 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.poster-inner .tool-footer {
+  border-top: 2px dashed var(--ink);
+  padding-top: 0.6rem;
+}
+
+.tool-card:hover { transform: translateY(-6px) rotate(-1deg); }
+
+/* ---------- compact posters ---------- */
+.tool-grid {
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 1.6rem;
+}
+
+.poster { padding: 10px; }
+
+.poster-inner { padding: 0.6rem 0.8rem 0.7rem; }
+
+.wanted {
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+  border-bottom-width: 2px;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.poster-inner h2 { font-size: 1.4rem; }
+
+.poster-inner .tool-category {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.poster-inner .tool-desc {
+  font-size: 0.88rem;
+  line-height: 1.35;
+  margin-bottom: 0.6rem;
+}
+
+.poster-inner .tool-footer { padding-top: 0.4rem; }
+
+/* ---------- pin button ---------- */
+.poster-inner { position: relative; }
+
+.pin-btn {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.pin-btn:hover,
+.pin-btn.pinned { color: var(--red); }
+
+/* ---------- captain's log ---------- */
+.log-btn,
+#log-back-btn,
+#clear-log-btn {
+  font-family: 'Caveat', cursive;
+  font-size: 1.4rem;
+  color: var(--ink);
+  background: var(--gold);
+  border: 3px solid var(--ink);
+  padding: 0.2rem 1rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 rgba(43, 29, 18, 0.4);
+}
+
+.log-btn:hover,
+#log-back-btn:hover,
+#clear-log-btn:hover { background: var(--red); color: #F0E2BE; }
+
+.log-btn { margin-top: 0.8rem; }
+
+#log-view {
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+#log-back-btn { display: block; margin: 0 auto; }
+
+#log-title {
+  font-family: 'IM Fell English SC', serif;
+  font-size: 3rem;
+  color: var(--navy);
+  background: rgba(240, 226, 190, 0.95);
+  border: 3px solid var(--ink);
+  max-width: 500px;
+  margin: 1rem auto 2rem;
+  padding: 0.5rem 1rem;
+}
+
+.log-list {
+  list-style: none;
+  text-align: left;
+  background: rgba(240, 226, 190, 0.95);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 rgba(43, 29, 18, 0.35);
+  padding: 0.4rem 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.log-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 2px dashed var(--ink);
+}
+
+.log-list li:last-child { border-bottom: none; }
+
+.log-name {
+  display: block;
+  font-family: 'IM Fell English SC', serif;
+  font-size: 1.4rem;
+  color: var(--navy);
+}
+
+.log-meta {
+  font-family: 'Caveat', cursive;
+  font-size: 1.15rem;
+  color: var(--red);
+}
+
+.log-list a { color: var(--teal); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.log-list a:hover { color: var(--red); }
+
+.log-empty { justify-content: center; font-family: 'Caveat', cursive; font-size: 1.3rem; }
+
+.intro {
+  font-size: 1rem;
+  margin-top: 0.3rem;
+}
+
+/* dim the map behind posters and the log */
+body.dim {
+  background:
+    linear-gradient(rgba(27, 58, 75, 0.55), rgba(27, 58, 75, 0.55)),
+    url('images/map.svg') center / cover fixed no-repeat,
+    var(--parchment);
+}
+
+/* wooden table behind the main map */
+body {
+  background: url('images/wood.svg') center / cover fixed no-repeat, #4A2F1A;
+}
+
+/* WANTED stamp at the bottom */
+.wanted {
+  font-size: 1.3rem;
+  border-bottom: none;
+  border-top: 2px solid var(--ink);
+  margin: 0.6rem 0 0;
+  padding: 0.3rem 0 0;
+}
+
+/* keep long names clear of the pin star */
+.poster-inner h2 {
+  padding: 0.2rem 1.4rem 0.4rem;
+}
+
+/* ---------- search bar ---------- */
+.search-bar {
+  width: min(96%, 700px);
+  margin: 0 auto 1.2rem;
+}
+
+.search-bar input {
+  width: 100%;
+  font-family: 'Alegreya', Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--ink);
+  background: rgba(240, 226, 190, 0.95);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 rgba(43, 29, 18, 0.4);
+  padding: 0.55rem 1rem;
+}
+
+.search-bar input:focus { outline: 3px solid var(--gold); }
+
+.board-empty {
+  grid-column: 1 / -1;
+  justify-self: center;
+  background: #F0E2BE;
+  border: 3px solid var(--ink);
+  padding: 0.8rem 1.2rem;
+  font-size: 1.1rem;
+}
+
+/* ---------- phones ---------- */
+.island-name { display: none; }
+
+@media (max-width: 700px) {
+  /* smaller banner and header buttons */
+  .site-header { width: 94%; margin: 1rem auto; padding: 0.8rem; }
+  .site-header h1 { font-size: 2.2rem; }
+  .tagline { font-size: 1.15rem; }
+  .intro { font-size: 0.95rem; }
+  .log-btn { font-size: 1.15rem; margin: 0.6rem 0.2rem 0; }
+
+  .search-bar { width: 94%; }
+
+  /* map = a picture on top, island buttons in a grid below */
+  .map-stage:not(.hidden) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+    width: 94%;
+    aspect-ratio: auto;
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+
+  .map-stage::before {
+    content: '';
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 10;
+    background: url('images/map.svg') center / 100% 100% no-repeat;
+    border: 3px solid var(--ink);
+    box-shadow: 4px 4px 0 rgba(43, 29, 18, 0.4);
+  }
+
+  .island,
+  .island:hover,
+  .island:focus-visible {
+    position: static;
+    width: auto;
+    height: auto;
+    transform: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.6rem 0.7rem;
+    background: #F0E2BE;
+    border: 3px solid var(--ink);
+    border-radius: 4px;
+    box-shadow: 3px 3px 0 rgba(43, 29, 18, 0.4);
+  }
+
+  .island-name {
+    display: inline;
+    font-family: 'IM Fell English SC', serif;
+    font-size: 1.05rem;
+    color: var(--ink);
+    text-align: left;
+  }
+
+  .island-badge { position: static; flex-shrink: 0; }
+
+  /* posters, titles and the log */
+  .tool-grid { padding: 0 1rem 3rem; }
+
+  #category-title,
+  #log-title {
+    font-size: 1.8rem;
+    width: 92%;
+    margin: 1rem auto 1.5rem;
+  }
+
+  .log-list li { flex-wrap: wrap; }
+}
